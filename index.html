@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E&amp;J PAYANO</title>
+<meta name="claude:search" content="Página de la empresa de software E&J PAYANO, de República Dominicana. Muestra sus programas para Windows, Mi AutoBanco y ClipsIA Pro, la política de la empresa y el correo de contacto. Portada azul con las pantallas de los dos programas.">
+<meta name="description" content="E&J PAYANO crea programas para Windows en español: Mi AutoBanco, para negocios de préstamos, y ClipsIA Pro, para sacar clips de videos largos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5cff'/%3E%3Cpath d='M28 18H15v28h13M15 32h11M49 18v19.5a8 8.5 0 0 1-16 0' fill='none' stroke='%23fff' stroke-width='6'/%3E%3Ccircle cx='37' cy='20' r='4' fill='%23ffb400'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#0c0f14,#f2f4f8);--soft:light-dark(#4b5360,#b3bbc8);
+  --line:light-dark(#d5dae2,#2c333e);--link:light-dark(#0a4fd8,#7fabff);--blue:#0a5cff;--yel:#ffb400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.band{padding:clamp(36px,6vw,80px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:800;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.08;font-weight:800;margin:0 0 28px}
+h3{margin:0;font-size:30px;line-height:1.1;font-weight:800}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;border:0;font:600 16px Figtree,"Segoe UI",sans-serif;
+  background:var(--yel);color:#0c0f14;text-decoration:none;cursor:pointer}
+
+.top{background:var(--blue);color:#fff;padding-top:18px}
+.top a:not(.btn){color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;margin-bottom:clamp(32px,5vw,64px)}
+nav a{text-decoration:none;font-weight:600;padding:10px 0}
+nav .logo{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:800;margin-right:auto}
+nav svg{width:42px;height:42px;border:2px solid #fff;border-radius:11px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p{font-size:19px;margin:20px 0 28px;max-width:32em}
+.pic{position:relative;padding:0 25% 0 0}
+.win{background:#f4f6f9;color:#212529;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px #00256e66;font-size:13px}
+.win header{background:#0c0f14;color:#fff;padding:10px 14px;font-weight:600}
+.win .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px}
+.win .grid div,.win li{background:#fff;border-radius:8px;padding:10px 12px}
+.win b{display:block;font-size:18px;line-height:1.3}
+.win ul{list-style:none;margin:0;padding:0 12px 14px;display:grid;gap:6px}
+.win li{display:flex;justify-content:space-between;gap:8px}
+.late{color:#b4232f}
+.phone{position:absolute;right:0;top:18%;width:28%;aspect-ratio:9/17;border-radius:18px;border:5px solid #0c0f14;overflow:hidden;
+  background:linear-gradient(#ff8c5a,#c7325a)}
+.phone svg{display:block;width:100%;height:100%}
+.hero .note{font-size:14px;margin:clamp(40px,7vw,64px) 0 0}
+
+.app{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:18px clamp(24px,5vw,72px);padding:34px 0;border-top:3px solid var(--ink)}
+.app .for{color:var(--soft);margin:8px 0 20px}
+.app ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px 32px}
+.app li b{display:block}
+.app li{color:var(--soft)}.app li b{color:var(--ink)}
+
+.how{background:var(--yel);color:#0c0f14}
+.how ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:28px 36px}
+.how b{display:block;font-size:21px;line-height:1.2;margin-bottom:6px}
+
+.pol{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:12px clamp(24px,5vw,72px);padding:24px 0;border-top:1px solid var(--line)}
+.pol h3{font-size:21px}
+.pol p+p,.pol ul{margin-top:10px}.pol ul{margin-bottom:0;padding-left:20px}.pol li+li{margin-top:6px}
+.date{color:var(--soft);margin:-16px 0 28px}
+
+.end{background:#0c0f14;color:#fff}
+.end .mail{display:block;font-size:clamp(20px,3.6vw,38px);font-weight:800;color:#fff;margin:18px 0 22px;overflow-wrap:anywhere}
+.end footer{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;margin-top:56px;padding-top:20px;border-top:1px solid #3a404a;color:#c3c9d3;font-size:15px}
+.end footer a{color:#fff}
+@media(max-width:820px){.hero,.app,.pol{grid-template-columns:minmax(0,1fr)}nav .logo{width:100%}}
+</style>
+</head>
+<body>
+
+<div class="band top" id="inicio"><div class="in">
+  <nav>
+    <a class="logo" href="#inicio"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#0a5cff"/><path d="M28 18H15v28h13M15 32h11M49 18v19.5a8 8.5 0 0 1-16 0" fill="none" stroke="#fff" stroke-width="6"/><circle cx="37" cy="20" r="4" fill="#ffb400"/></svg>E&amp;J PAYANO</a>
+    <a href="#programas">Programas</a><a href="#politica">Política</a><a href="#contacto">Contacto</a>
+  </nav>
+  <div class="hero">
+    <div>
+      <h1>Programas para Windows, en español, que trabajan en tu computadora</h1>
+      <p>E&amp;J PAYANO es una empresa dominicana de software. Hacemos Mi AutoBanco, para negocios de préstamos, y ClipsIA Pro, para quienes publican videos.</p>
+      <a class="btn" href="#programas">Ver los programas</a>
+    </div>
+    <div>
+      <div class="pic" role="img" aria-label="Pantalla de Mi AutoBanco con los cobros del día y un clip vertical hecho con ClipsIA Pro">
+        <div class="win">
+          <header>Mi AutoBanco</header>
+          <div class="grid"><div>Cobros de hoy<b>RD$ 8,450.00</b></div><div>Por cobrar<b>RD$ 126,300.00</b></div></div>
+          <ul><li><span>Ana P.</span><span>RD$ 3,500.00</span></li><li><span>Luis M.</span><span class="late">3 días de atraso</span></li><li><span>Rosa D.</span><span>RD$ 1,450.00</span></li><li><span>Juan C.</span><span>Pagó hoy</span></li></ul>
+        </div>
+        <div class="phone"><svg viewBox="0 0 90 170" preserveAspectRatio="xMidYMid slice"><circle cx="66" cy="34" r="16" fill="#ffd27a"/><path d="M0 170v-34c14-22 24-26 45-26s33 6 45 26v34z" fill="#3b1535"/><path d="M36 92h18v22a9 9 0 0 1-18 0z" fill="#8f4a34"/><ellipse cx="45" cy="78" rx="19" ry="23" fill="#b9684a"/><path d="M25 76c-3-30 43-34 40-2-6-10-22-14-40 2z" fill="#22101c"/><path d="M38 88q7 7 14 0" stroke="#22101c" stroke-width="2.5" fill="none"/><path d="M68 142V108" stroke="#111" stroke-width="5"/><rect x="61" y="90" width="14" height="22" rx="7" fill="#111"/><rect x="8" y="128" width="74" height="19" rx="4" fill="#ffb400"/><text x="45" y="141.500" text-anchor="middle" font-family="Figtree,Arial,sans-serif" font-weight="800" font-size="11.500" fill="#0c0f14">¡No lo creo!</text></svg></div>
+      </div>
+      <p class="note">Imágenes ilustrativas con datos de ejemplo.</p>
+    </div>
+  </div>
+</div></div>
+
+<section class="band" id="programas"><div class="in">
+  <h2>Nuestros programas</h2>
+  <div id="lista"></div>
+</div></section>
+
+<section class="band how"><div class="in">
+  <h2>Cómo trabajamos contigo</h2>
+  <ol>
+    <li><b>Nos escribes</b>Cuéntanos qué necesitas y qué computadora usas.</li>
+    <li><b>Lo ves funcionando</b>Te mostramos el programa antes de que decidas.</li>
+    <li><b>Acuerdo por escrito</b>Recibes el precio, lo que incluye y el soporte antes de pagar.</li>
+    <li><b>Instalación y ayuda</b>Lo dejamos listo en tu computadora y te enseñamos a usarlo.</li>
+  </ol>
+</div></section>
+
+<section class="band" id="politica"><div class="in">
+  <h2>Política de la empresa</h2>
+  <p class="date">Última actualización: 27 de diciembre de 2026. Si la cambiamos, publicaremos aquí la versión nueva con su fecha.</p>
+
+  <div class="pol"><h3>Tus datos son tuyos</h3><div>
+    <p>Nuestros programas guardan la información en tu computadora. E&amp;J PAYANO no tiene servidores que reciban los datos de tus clientes, tus préstamos ni tus videos, y no vende ni comparte datos con anunciantes.</p>
+    <p>Si nos das acceso a tu computadora o nos mandas una copia para resolver un problema, la usamos solo para eso y la borramos al terminar.</p>
+  </div></div>
+
+  <div class="pol"><h3>Qué sale de tu computadora</h3><div>
+    <ul>
+      <li><b>Mi AutoBanco:</b> usa internet al instalarse o actualizarse. Si pulsas un botón de WhatsApp, el mensaje pasa por WhatsApp. El acceso desde fuera del negocio es opcional y usa Tailscale. El programa trae su política completa al pie de la pantalla.</li>
+      <li><b>ClipsIA Pro:</b> usa otros servicios, como YouTube, TikTok o inteligencia artificial, solo en las funciones que tú actives. Está detallado en su <a href="https://payano2003.github.io/ClipsIA-actualizaciones/privacidad.html">política de privacidad</a>.</li>
+      <li><b>Esta página:</b> no tiene formularios ni usa cookies propias. Carga la letra desde Google Fonts. Si nos escribes, usamos tu correo para responderte.</li>
+    </ul>
+  </div></div>
+
+  <div class="pol"><h3>Tu responsabilidad con los datos</h3><div>
+    <p>Si registras datos de tus clientes, tú respondes por ellos. Pide solo lo necesario, protege tus contraseñas y cumple la Ley 172-13 sobre protección de datos personales de República Dominicana.</p>
+    <p>Guarda copias de seguridad fuera de la computadora. Como no tenemos tus datos, no podemos recuperarlos si se pierden.</p>
+  </div></div>
+
+  <div class="pol"><h3>Licencia de uso</h3><div>
+    <p>Al adquirir un programa recibes permiso para usarlo en las computadoras acordadas. El programa sigue siendo de E&amp;J PAYANO: no se puede copiar, revender ni distribuir sin permiso escrito. La información que guardas en él es tuya.</p>
+  </div></div>
+
+  <div class="pol"><h3>Precios, pagos y devoluciones</h3><div>
+    <p>Antes de pagar recibes por escrito el precio, lo que incluye, la duración y las condiciones de cancelación y devolución. No hacemos cobros que no hayas aceptado.</p>
+  </div></div>
+
+  <div class="pol"><h3>Soporte y fallas</h3><div>
+    <p>Atendemos por correo. Cuéntanos qué hacías y, si puedes, manda una foto de la pantalla, tapando los datos personales. El alcance y el tiempo del soporte son los que se acuerden por escrito.</p>
+    <p>Probamos los programas antes de entregarlos, pero ningún programa está libre de errores. Revisa los montos y documentos importantes antes de usarlos.</p>
+  </div></div>
+
+  <div class="pol"><h3>Uso correcto</h3><div>
+    <p>Nuestros programas deben usarse dentro de la ley. Quien los usa responde por los intereses, moras, contratos y contenidos que maneje con ellos. Los modelos de documentos no sustituyen la revisión de un abogado o notario.</p>
+  </div></div>
+
+  <div class="pol"><h3>Reclamos y ley aplicable</h3><div>
+    <p>Si algo no salió bien, escríbenos y buscaremos una solución contigo. Esta política se rige por las leyes de la República Dominicana y no limita los derechos que la ley te da como consumidor.</p>
+    <p>Si un programa tiene términos propios, como los de <a href="https://payano2003.github.io/ClipsIA-actualizaciones/terminos.html">ClipsIA Pro</a>, esos se aplican a ese programa.</p>
+  </div></div>
+</div></section>
+
+<section class="band end" id="contacto"><div class="in">
+  <h2 style="margin:0">Pide una demostración o haz una pregunta</h2>
+  <a class="mail" id="mail" href="mailto:albertopayano2003@gmail.com">albertopayano2003@gmail.com</a>
+  <button class="btn" id="copiar" type="button">Copiar correo</button>
+  <footer><span>© 2026 E&amp;J PAYANO · República Dominicana</span><span><a href="#programas">Programas</a> · <a href="#politica">Política</a></span></footer>
+</div></section>
+
+<script>
+{
+  // PARA AGREGAR UN PROGRAMA: copia uno de estos bloques { ... }, y cambia los textos.
+  // "enlace" es opcional; si se deja vacío, el botón lleva a Contacto.
+  const PROGRAMAS = [
+    {
+      nombre: 'Mi AutoBanco',
+      para: 'Para negocios de préstamos. Windows 10 y 11.',
+      boton: 'Pedir una demostración', enlace: '',
+      puntos: [
+        ['Préstamos y cuotas', 'Diarios, semanales, quincenales o mensuales, con interés y mora calculados.'],
+        ['Cobros del día', 'Quién paga hoy, quién está atrasado y cuánto debe.'],
+        ['Papeles listos', 'Recibos, estados de cuenta en PDF, contratos y cartas de saldo.'],
+        ['Usuarios con permisos', 'Dueño, administración y cobrador: cada uno ve lo que le toca.'],
+        ['Desde el teléfono', 'Entra por el WiFi del negocio o, si lo activas, desde fuera.'],
+        ['Copias de seguridad', 'Una automática cada día que se usa, y exportación a Excel.'],
+      ],
+    },
+    {
+      nombre: 'ClipsIA Pro',
+      para: 'Para creadores de contenido. Windows, por suscripción mensual.',
+      boton: 'Ver la página de ClipsIA Pro', enlace: 'https://payano2003.github.io/ClipsIA-actualizaciones/',
+      puntos: [
+        ['Encuentra los momentos', 'Analiza directos, podcasts y entrevistas de YouTube, Twitch o tu computadora.'],
+        ['Edita en vertical', 'Formato 9:16 con subtítulos animados, título, música y efectos.'],
+        ['Manda a TikTok', 'El clip llega a tus borradores con la conexión oficial de TikTok.'],
+        ['Vigila canales', 'Te avisa cuando tus canales favoritos suben un video.'],
+      ],
+    },
+  ];
+
+  const nuevo = (tag, clase, texto) => {
+    const e = document.createElement(tag);
+    if (clase) e.className = clase;
+    if (texto) e.textContent = texto;
+    return e;
+  };
+  for (const p of PROGRAMAS) {
+    const app = nuevo('article', 'app'), izq = nuevo('div'), ul = nuevo('ul');
+    const btn = nuevo('a', 'btn', p.boton);
+    btn.href = p.enlace || '#contacto';
+    izq.append(nuevo('h3', '', p.nombre), nuevo('p', 'for', p.para), btn);
+    for (const [titulo, texto] of p.puntos) {
+      const li = nuevo('li');
+      li.append(nuevo('b', '', titulo), texto);
+      ul.append(li);
+    }
+    app.append(izq, ul);
+    document.getElementById('lista').append(app);
+  }
+
+  const copiar = document.getElementById('copiar');
+  copiar.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(document.getElementById('mail').textContent);
+      copiar.textContent = 'Correo copiado';
+    } catch { copiar.textContent = 'Selecciona el correo y cópialo'; }
+    setTimeout(() => copiar.textContent = 'Copiar correo', 2500);
+  });
+}
+</script>
+</body>
+</html>

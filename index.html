@@ -52,6 +52,7 @@ nav svg{width:42px;height:42px;border:2px solid #fff;border-radius:11px}
 .app .for{color:var(--soft);margin:8px 0 20px}
 .app ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:16px 32px}
 .app li b{display:block}
+.app .precios{display:flex;flex-wrap:wrap;gap:12px 28px}.app .precios b{font-size:26px;line-height:1.2;font-weight:800;white-space:nowrap}
 .app li{color:var(--soft)}.app li b{color:var(--ink)}
 
 .how{background:var(--yel);color:#0c0f14}
@@ -136,6 +137,7 @@ nav svg{width:42px;height:42px;border:2px solid #fff;border-radius:11px}
 
   <div class="pol"><h3>Licencia de uso</h3><div>
     <p>Al adquirir un programa recibes permiso para usarlo en las computadoras acordadas. El programa sigue siendo de E&amp;J PAYANO: no se puede copiar, revender ni distribuir sin permiso escrito. La información que guardas en él es tuya.</p>
+    <p>Cada licencia de Mi AutoBanco sirve en una sola computadora. Si pagas por mes y la membresía vence, puedes seguir viendo, copiando y exportando tus datos, pero no registrar nada nuevo hasta renovarla.</p>
   </div></div>
 
   <div class="pol"><h3>Precios, pagos y devoluciones</h3><div>
@@ -172,7 +174,12 @@ nav svg{width:42px;height:42px;border:2px solid #fff;border-radius:11px}
     {
       nombre: 'Mi AutoBanco',
       para: 'Para negocios de préstamos. Windows 10 y 11.',
-      boton: 'Pedir una demostración', enlace: '',
+      boton: 'Pedir la prueba gratis', enlace: '',
+      precios: [
+        ['RD$ 1,000', 'al mes'],
+        ['RD$ 15,000', 'pago único, no vence'],
+      ],
+      nota: 'Prueba gratis de 7 días. Instalación incluida. Precio por computadora; los teléfonos del negocio no pagan aparte.',
       puntos: [
         ['Préstamos y cuotas', 'Diarios, semanales, quincenales o mensuales, con interés y mora calculados.'],
         ['Cobros del día', 'Quién paga hoy, quién está atrasado y cuánto debe.'],
@@ -205,7 +212,17 @@ nav svg{width:42px;height:42px;border:2px solid #fff;border-radius:11px}
     const app = nuevo('article', 'app'), izq = nuevo('div'), ul = nuevo('ul');
     const btn = nuevo('a', 'btn', p.boton);
     btn.href = p.enlace || '#contacto';
-    izq.append(nuevo('h3', '', p.nombre), nuevo('p', 'for', p.para), btn);
+    izq.append(nuevo('h3', '', p.nombre), nuevo('p', 'for', p.para));
+    if (p.precios) {
+      const lista = nuevo('ul', 'precios');
+      for (const [monto, texto] of p.precios) {
+        const li = nuevo('li');
+        li.append(nuevo('b', '', monto), texto);
+        lista.append(li);
+      }
+      izq.append(lista, nuevo('p', 'for', p.nota));
+    }
+    izq.append(btn);
     for (const [titulo, texto] of p.puntos) {
       const li = nuevo('li');
       li.append(nuevo('b', '', titulo), texto);
